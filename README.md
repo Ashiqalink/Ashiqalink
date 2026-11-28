@@ -20,11 +20,11 @@ I build games, websites and local AI tools with the help of AI tools. I like pro
 
 ## Games
 
-I built visual-ai-game-engine, which turns webcam face, hand and body tracking into game input and physics. The visual-ai-games collection runs on it and includes duckhunt, flappy, depthpong, punchy and signduel, all played without a controller.
+I built visual-ai-game-engine, which turns webcam face, hand and body tracking into game input and physics. The visual-ai-games collection runs on it and includes sling, duckhunt, flappy, depthpong, punchy and signduel, all played without a controller.
 
 I made Coup d'Etat, Baby! (codexjam), a low-poly stealth-brawler built in 12 hours for a game jam.
 
-I also built FLOODGATE, a solo entry for Epic Game Jam 2026 made in Unreal Engine 5.8. It is a rain-soaked 2.5D stealth noir where you play a thief racing a rising flood to open the waterworks gate, and every kill darkens the night. A second playthrough, Take 2, removes the killing and offers four endings.
+I also built FLOODGATE, a solo entry for Epic Game Jam 2026 made in Unreal Engine 5.8.
 ## A few of my projects
 
 | Project | Description |
@@ -34,4 +34,4 @@ I also built FLOODGATE, a solo entry for Epic Game Jam 2026 made in Unreal Engin
 | [explainingquantumcomputer](https://github.com/Ashiqalink/explainingquantumcomputer) | Interactive 3D explainer of how a superconducting quantum computer works |
 | [quantum-workbook](https://github.com/Ashiqalink/quantum-workbook) | Quantum computing workbook in HTML |
 
-I am also interested in NPUs and what they can do to improve performance and battery life. I want to use them for efficiency, and I test them against the CPU and integrated GPU, including energy use. My game engine also uses OpenVINO-based accelerator support for camera tracking.
+I am also interested in NPUs and what they can do to improve performance and battery life. I want to use them for efficiency and I test them against the CPU and integrated GPU, including energy use. My game engine also uses OpenVINO-based accelerator support for camera tracking.
