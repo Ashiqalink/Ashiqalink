@@ -1,19 +1,5 @@
 ﻿<h1 align="center">Ashiq Ali N K</h1>
 
-<p align="center">
-  Developer working on games and AI tools, based in Kochi, Kerala, India
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
-</p>
-
----
-
 ## About
 
 I build games, websites and local AI tools with the help of AI tools. I like projects where the result is something you can run, click or play. I also  love learning about technology that is not yet implemented practically (So currently learning Quantum Computing)
